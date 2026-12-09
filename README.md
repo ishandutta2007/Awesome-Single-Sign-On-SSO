@@ -64,7 +64,7 @@ The **Identity & Access Management (IAM) / Single Sign-On market** is estimated 
 | **[Gluu / Janssen Project](https://github.com/JanssenProject/jans)** | [![GitHub Repo stars](https://img.shields.io/github/stars/JanssenProject/jans?style=social)](https://github.com/JanssenProject/jans/stargazers) | Linux Foundation cloud-native IAM & digital identity platform for high-throughput OAuth 2.0, OIDC, FAPI, SAML federation | OAuth 2.0, OIDC, FAPI, SAML 2.0, SCIM, CIBA | Java, Go | Apache-2.0 |
 | **[Shibboleth IdP](https://github.com/shibboleth/shibboleth-identity-provider)** | [![GitHub Repo stars](https://img.shields.io/github/stars/shibboleth/shibboleth-identity-provider?style=social)](https://github.com/shibboleth/shibboleth-identity-provider/stargazers) | Standards-based SAML 2.0 and OIDC IdP widely deployed across universities, research federations (eduGAIN), government agencies | SAML 2.0, OIDC, CAS, WS-Fed, MFA | Java | BSD-3-Clause |
 
-> **Star badges** use `style=social` and link directly to each repo's stargazers page. Table sorted by **GitHub stars (descending)** as of Dec 2024.
+> **Stars_Badges** use `style=social` and link directly to each repo's stargazers page. Table sorted by **GitHub_Stars (descending)** as of Dec 2024.
 
 ---
 
@@ -115,8 +115,17 @@ Your support keeps this resource updated and growing! 🙏
 
 ## ⚠️ Disclaimer
 
-This list is curated for informational purposes. Pricing, features, and free-tier limits change frequently — always verify on the vendor's official website before making decisions. Inclusion does not imply endorsement. Open-source project stars and valuations are approximate as of **December 2024**.
+This list is curated for informational purposes. Pricing, features, and free-tier limits change frequently — always verify on the vendor's official website before making decisions. Inclusion does not imply endorsement. Open-source project GitHub_Stars and valuations are approximate as of **December 2024**.
 
 ---
 
 *Last updated: December 2026*
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Single-Sign-On-SSO&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Single-Sign-On-SSO_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Single-Sign-On-SSO_growth.svg">
+  </picture>
+</a>
